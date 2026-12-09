@@ -64,12 +64,6 @@ export default function Home() {
             <a href="https://wa.me/917418014367" target="_blank" rel="noreferrer">+91 74180 14367</a>
           </article>
           <article>
-            <p>Partnerships &amp; outreach · WhatsApp</p>
-            <h3>Lavanya</h3>
-            <span>Business Development</span>
-            <a href="https://wa.me/919548236647" target="_blank" rel="noreferrer">+91 95482 36647</a>
-          </article>
-          <article>
             <p>Professional profile</p>
             <h3>M. V. Dharaneesh</h3>
             <span>LinkedIn</span>
