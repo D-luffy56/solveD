@@ -12,7 +12,7 @@ export default function Home() {
     <main id="top">
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="solveD home">solve<span>D</span></a>
-        <nav aria-label="Primary navigation"><a href="#services">Services</a><a href="#process">Process</a><a href="#intake">Project brief</a><a href="#contact">Contact</a></nav>
+        <nav aria-label="Primary navigation"><a href="#services">Services</a><a href="/case-studies">Case studies</a><a className="process-nav" href="#process">Process</a><a href="#intake">Project brief</a><a href="#contact">Contact</a></nav>
       </header>
 
       <section className="intro section-shell">
@@ -24,6 +24,18 @@ export default function Home() {
         <div className="section-title"><p>01 / Services</p><h2>Start with the smallest study that can change a decision.</h2></div>
         <div className="service-list">{offers.map((offer) => <article className="service-row" key={offer.name}><div><h3>{offer.name}</h3><p>{offer.scope}</p></div><dl><div><dt>Delivery</dt><dd>{offer.delivery}</dd></div><div><dt>Launch price</dt><dd>{offer.price}</dd></div></dl><a href="#intake">Request review</a></article>)}</div>
         <p className="service-note">Mission Feasibility Check fees are credited toward a Concept Feasibility Sprint when upgraded within 14 days for the same mission and baseline. Taxes and transaction charges are confirmed in the proposal.</p>
+      </section>
+
+      <section id="case-studies" className="section-shell content-section portfolio-summary" aria-labelledby="case-studies-title">
+        <div className="section-title"><p>Selected engineering work</p><h2 id="case-studies-title">The methods and evidence behind the work.</h2></div>
+        <p className="portfolio-summary-copy">Explore M.V. Dharaneesh’s academic team projects and solver integration work: measured results, reproducible comparisons and clear limits on what has been demonstrated.</p>
+        <div className="case-card-grid">
+          <a className="case-card" href="/case-studies#naca0012"><span className="case-status">Saved surrogate evaluation</span><h3>NACA0012 CFD + POD-MLP</h3><p>A 40-case training database compressed into four POD modes for rapid fixed-airfoil field prediction.</p><span className="case-card-link">Explore the CFD study</span></a>
+          <a className="case-card" href="/case-studies#physics-informed"><span className="case-status">Frozen checkpoint comparison</span><h3>POD-PINN + DeepONet</h3><p>Common-grid field errors, aerodynamic checks and credited team comparisons reveal where each model helps.</p><span className="case-card-link">Explore the model assessment</span></a>
+          <a className="case-card" href="/case-studies#verification"><span className="case-status">Manufactured-solution study</span><h3>Numerical solver verification</h3><p>FDM, FVM and FEM across five grids, separating discretization accuracy from solver convergence.</p><span className="case-card-link">Explore the verification study</span></a>
+          <a className="case-card" href="/case-studies#tool-integration"><span className="case-status case-status-progress">Integration in progress</span><h3>Solver tool integration</h3><p>Actual OpenFOAM meshing and ParaView output, with MATLAB setup and unfinished stages clearly identified.</p><span className="case-card-link">Explore the integration work</span></a>
+        </div>
+        <div className="portfolio-actions"><a className="primary-link" href="/case-studies">View all case studies</a><a className="text-link" href="/portfolio/mv-dharaneesh-engineering-portfolio.pdf" download>Download portfolio PDF</a></div>
       </section>
 
       <section id="process" className="process-section"><div className="section-shell">
