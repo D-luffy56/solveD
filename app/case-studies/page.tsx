@@ -12,7 +12,7 @@ export default function CaseStudies() {
     <main id="top">
       <header className="site-header">
         <a className="wordmark" href="/" aria-label="solveD home">solve<span>D</span></a>
-        <nav aria-label="Primary navigation"><a href="/#services">Services</a><a href="/case-studies" aria-current="page">Case studies</a><a href="/#intake">Project brief</a><a href="/#contact">Contact</a></nav>
+        <nav aria-label="Primary navigation"><a href="/#services">Services</a><a href="/case-studies" aria-current="page">Case studies</a><a href="/project-brief#intake">Project brief</a><a href="/#contact">Contact</a></nav>
       </header>
 
       <section className="section-shell portfolio-intro">
@@ -70,3 +70,5 @@ export default function CaseStudies() {
     </main>
   );
 }
+
+
